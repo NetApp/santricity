@@ -23,7 +23,7 @@ description:
      - Create, delete, or modify mappings between a volume and a targeted host/host+ group.
 version_added: "2.2.0"
 extends_documentation_fragment:
-    - netapp_eseries.santricity.santricity.netapp.eseries
+    - netapp_eseries.santricity.netapp.eseries
 options:
   state:
     description:

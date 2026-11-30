@@ -21,7 +21,7 @@ description:
 version_added: '2.7.0'
 author: Michael Price (@lmprice)
 extends_documentation_fragment:
-    - netapp_eseries.santricity.santricity.netapp.eseries
+    - netapp_eseries.santricity.netapp.eseries
 options:
     state:
         description:

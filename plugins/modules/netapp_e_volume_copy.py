@@ -20,7 +20,7 @@ description:
 version_added: '2.2.0'
 author: Kevin Hulquest (@hulquest)
 extends_documentation_fragment:
-    - netapp_eseries.santricity.santricity.netapp.eseries
+    - netapp_eseries.santricity.netapp.eseries
 options:
     ssid:
         description:
