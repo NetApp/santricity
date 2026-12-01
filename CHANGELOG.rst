@@ -4,18 +4,26 @@ Netapp E-Series SANtricity Collection Release Notes
 
 .. contents:: Topics
 
-v2.0.3
+v2.0.4
 ======
 
 Bugfixes
 --------
 
-- na_santricity_volume and nar_santricity_host - Restore backwards compatibility for the renamed ``raid_level`` volume option by accepting it as an alias of ``ddp_raid_level``.
+- netapp_e_* modules - Fix invalid ``extends_documentation_fragment`` references, which pointed to ``netapp_eseries.santricity.santricity.netapp.eseries`` instead of ``netapp_eseries.santricity.netapp.eseries``.
+
+v2.0.3
+======
 
 Deprecated Features
 -------------------
 
 - na_santricity_volume and nar_santricity_host - The ``raid_level`` volume option alias is deprecated and will be removed in version 3.0.0. Use ``ddp_raid_level`` instead.
+
+Bugfixes
+--------
+
+- na_santricity_volume and nar_santricity_host - Restore backwards compatibility for the renamed ``raid_level`` volume option by accepting it as an alias of ``ddp_raid_level``.
 
 v2.0.2
 ======

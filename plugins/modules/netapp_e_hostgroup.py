@@ -23,7 +23,7 @@ author:
     - Nathan Swartz (@ndswartz)
 description: Create, update or destroy host groups on a NetApp E-Series storage array.
 extends_documentation_fragment:
-    - netapp_eseries.santricity.santricity.netapp.eseries
+    - netapp_eseries.santricity.netapp.eseries
 options:
     state:
         required: true

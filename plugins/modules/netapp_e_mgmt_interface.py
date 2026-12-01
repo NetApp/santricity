@@ -22,7 +22,7 @@ author:
     - Michael Price (@lmprice)
     - Nathan Swartz (@ndswartz)
 extends_documentation_fragment:
-    - netapp_eseries.santricity.santricity.netapp.eseries
+    - netapp_eseries.santricity.netapp.eseries
 options:
     state:
         description:
